@@ -223,9 +223,10 @@
   font-variant-numeric: tabular-nums;
 }
 
+/* Sits fully inside the page: no bleed past the right edge */
 .browser {
-  margin: 0 -4rem 0 0;
-  border-radius: 10px 0 0 10px;
+  margin: 0;
+  border-radius: 10px;
   overflow: hidden;
   background: #16271d;
   box-shadow: 0 30px 80px -30px rgba(28, 25, 23, 0.45);
@@ -379,10 +380,7 @@
     margin-bottom: 3.5rem;
   }
   .travelText { padding: 0; order: 2; }
-  .browser {
-    order: 1;
-    margin: 0 -1.5rem 0 0;
-  }
+  .browser { order: 1; }
   .browserBar { height: 2rem; }
 
   .pair {
