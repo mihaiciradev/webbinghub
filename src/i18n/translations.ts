@@ -31,6 +31,13 @@ export type Translations = {
     items: [string, string, string, string];
   };
   home: {
+    ai: {
+      label: string;
+      heading: string;
+      body: string;
+      button: string;
+      buttonAria: string;
+    };
     services: {
       label: string;
       heading1: string;
@@ -222,6 +229,13 @@ const en: Translations = {
     ],
   },
   home: {
+    ai: {
+      label:      'AI assistants',
+      heading:    'We add an assistant to your business.',
+      body:       'A customer asks the company’s own data and gets an answer. Someone on the team gets through a job without opening five tools. The assistant sits on the systems you already run. On a tailored project, you own it.',
+      button:     'Book 30 minutes',
+      buttonAria: 'Book a 30-minute call with Mihai Cîra on Calendly (opens in a new tab)',
+    },
     services: {
       label:     'What we build',
       heading1:  'Five kinds',
@@ -564,6 +578,13 @@ const ro: Translations = {
     ],
   },
   home: {
+    ai: {
+      label:      'Asistenți AI',
+      heading:    'Îți adăugăm un asistent în firmă.',
+      body:       'Un client întreabă datele firmei și primește un răspuns. Cineva din echipă își duce treaba până la capăt fără să deschidă cinci unelte. Asistentul stă pe sistemele pe care le folosești deja. La un proiect făcut pentru tine, e al tău.',
+      button:     'Rezervă 30 de minute',
+      buttonAria: 'Rezervă o discuție de 30 de minute cu Mihai Cîra pe Calendly (se deschide într-un tab nou)',
+    },
     services: {
       label:     'Ce construim',
       heading1:  'Cinci feluri',

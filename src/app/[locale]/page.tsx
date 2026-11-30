@@ -3,6 +3,7 @@ import type { Locale } from "@/i18n/config";
 import { locales } from "@/i18n/config";
 import { getTranslations, pageAlternates } from "@/i18n/utils";
 import HeroSection from "@/app/HeroSection/HeroSection";
+import AiOfferSection from "@/app/AiOfferSection/AiOfferSection";
 import ServicesSection from "@/app/ServicesSection/ServicesSection";
 import ProofSection from "@/app/ProofSection/ProofSection";
 import ProcessSection from "@/app/ProcessSection/ProcessSection";
@@ -185,6 +186,7 @@ export default function HomePage({ params }: { params: { locale: Locale } }) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(t.home.faq.items)) }}
       />
       <HeroSection locale={locale} t={t.hero} />
+      <AiOfferSection t={t.home.ai} />
       <ServicesSection t={t.home.services} />
       <ProofSection proof={t.home.proof} />
       <BrandsSection locale={locale} t={t.home.brands} />

@@ -7,6 +7,7 @@ interface TrackedCTAProps {
   className?: string;
   children: React.ReactNode;
   external?: boolean;
+  "aria-label"?: string;
 }
 
 /**
@@ -18,12 +19,14 @@ export default function TrackedCTA({
   className,
   children,
   external,
+  "aria-label": ariaLabel,
 }: TrackedCTAProps) {
   return (
     <a
       href={href}
       onClick={trackContactConversion}
       className={className}
+      aria-label={ariaLabel}
       {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
     >
       {children}
