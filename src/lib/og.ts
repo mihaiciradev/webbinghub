@@ -1,16 +1,15 @@
-import { readFileSync } from "fs";
-import { join } from "path";
+import { LOGO_MASCOT_SVG, LOGO_TEXT_SVG } from "./ogLogos";
 
-/** Returns the only_text_gold.svg as a base64 data URI for use inside ImageResponse */
+const svgDataUri = (svg: string) => `data:image/svg+xml;base64,${Buffer.from(svg).toString("base64")}`;
+
+/** The text logo (only_text_gold.svg) as a base64 data URI for use inside ImageResponse */
 export function getLogoDataUri(): string {
-  const buf = readFileSync(join(process.cwd(), "src/new/only_text_gold.svg"));
-  return `data:image/svg+xml;base64,${buf.toString("base64")}`;
+  return svgDataUri(LOGO_TEXT_SVG);
 }
 
-/** Returns the mascot logo (full_logo_gold.svg) as a base64 data URI */
+/** The mascot logo (logo_gold.svg) as a base64 data URI */
 export function getMascotDataUri(): string {
-  const buf = readFileSync(join(process.cwd(), "src/new/logo_gold.svg"));
-  return `data:image/svg+xml;base64,${buf.toString("base64")}`;
+  return svgDataUri(LOGO_MASCOT_SVG);
 }
 
 /**
