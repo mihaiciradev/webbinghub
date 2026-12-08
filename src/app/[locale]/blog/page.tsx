@@ -27,6 +27,7 @@ export async function generateMetadata({
 }
 
 const POSTS = [
+  { slug: "travel-agency-website-is-not-a-brochure", dateTime: "2026-12-08" },
   { slug: "can-claude-replace-travel-agency-software", dateTime: "2026-11-24" },
   { slug: "hotel-reporting-pms-vs-bi-vs-custom-integration", dateTime: "2026-11-17" },
   { slug: "hotel-supplier-api-failure-booking-platform", dateTime: "2026-11-11" },

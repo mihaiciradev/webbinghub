@@ -16,6 +16,14 @@ export const esBlog: Translations['pages']['blog'] = {
   articleCount: (n) => (n === 1 ? '1 artículo' : `${n} artículos`),
   inEnglish: null,
   posts: {
+    'travel-agency-website-is-not-a-brochure': {
+      title: 'La web de tu agencia de viajes no es un folleto',
+      date: '8 de diciembre de 2026',
+      readTime: '5 min de lectura',
+      excerpt:
+        'La mayoría de las agencias no necesitan una web más bonita. Necesitan una que ayude a elegir, a confiar en la agencia y a dar el siguiente paso, también después de enviar una solicitud.',
+      tags: ['Webs de viajes', 'UX', 'Agencias de viajes'],
+    },
     'can-claude-replace-travel-agency-software': {
       title: '¿Puede Claude sustituir el software de una agencia de viajes?',
       date: '24 de noviembre de 2026',

@@ -450,6 +450,13 @@ const en: Translations = {
       articleCount: (n) => `${n} article${n !== 1 ? 's' : ''}`,
       inEnglish: null,
       posts: {
+        'travel-agency-website-is-not-a-brochure': {
+          title: "Your Travel Agency's Website Is Not a Brochure",
+          date: '8 December 2026',
+          readTime: '5 min read',
+          excerpt: "Most agencies don't need a prettier website. They need one that helps people choose, trust the agency and take the next step, including after they send an enquiry.",
+          tags: ['Travel websites', 'UX', 'Travel agencies'],
+        },
         'can-claude-replace-travel-agency-software': {
           title: 'Can Claude Replace Travel Agency Software?',
           date: '24 November 2026',
@@ -799,6 +806,13 @@ const ro: Translations = {
       articleCount: (n) => (n === 1 ? '1 articol' : `${n} articole`),
       inEnglish:   null,
       posts: {
+        'travel-agency-website-is-not-a-brochure': {
+          title: 'Site-ul agenției tale de turism nu e o broșură',
+          date: '8 decembrie 2026',
+          readTime: '5 min de citit',
+          excerpt: 'Majoritatea agențiilor nu au nevoie de un site mai frumos. Au nevoie de unul care îi ajută pe oameni să aleagă, să aibă încredere și să facă pasul următor, inclusiv după ce trimit o cerere.',
+          tags: ['Site-uri de turism', 'UX', 'Agenții de turism'],
+        },
         'can-claude-replace-travel-agency-software': {
           title: 'Poate Claude să înlocuiască software-ul unei agenții de turism?',
           date: '24 noiembrie 2026',
