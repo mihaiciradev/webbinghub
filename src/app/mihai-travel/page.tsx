@@ -13,7 +13,7 @@ const jost = Jost({ subsets: ["latin"], variable: "--font-jost", weight: ["300",
 
 const PAGE_URL = "https://webbinghub.io/mihai-travel";
 const TITLE = "Mihai Cîra · proiecte pentru turism";
-const DESCRIPTION = "Fac aplicații pentru agenții de turism și ghizi. Aici sunt toate, pe scurt: ghidu.ro, TRAVEL, ALVIREYA și soluții software la comandă.";
+const DESCRIPTION = "Construiesc software pentru turism, pentru agenții și pentru ghizi: ghidu.ro, TRAVEL, ALVIREYA și soluții la comandă.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://webbinghub.io"),
@@ -46,14 +46,14 @@ const PROJECTS: Project[] = [
     href: "https://ghidu.ro",
     host: "ghidu.ro",
     badge: "cel mai nou",
-    text: "Locul unde agențiile de turism din România și ghizii români, din țară sau din străinătate, se găsesc mai ușor. Agențiile caută ghizi după limbă, zonă și experiență și îi contactează direct; ghizii își fac un profil.",
+    text: "Locul în care agențiile de turism din România și ghizii români, din țară sau din străinătate, se găsesc unii pe alții. Agențiile caută ghizi după limbă, zonă și experiență și îi contactează direct. Ghizii își fac un profil și sunt găsiți.",
     details: (
       <>
         <p>
           Lansare: <time dateTime="2027-01-05">5 ianuarie 2027</time>.
         </p>
         <p>
-          Preînscrierea e deschisă și gratuită: primii 25 de ghizi au 6 luni gratuit, primele 10 agenții 12 luni.
+          Preînscrierea e deschisă și gratuită. Primii 25 de ghizi primesc 6 luni gratuite, iar primele 10 agenții, 12 luni.
         </p>
       </>
     ),
@@ -62,19 +62,19 @@ const PROJECTS: Project[] = [
     name: "TRAVEL",
     href: "https://travel.webbinghub.io",
     host: "travel.webbinghub.io",
-    text: "Program pentru agenții: caută hoteluri la toți furnizorii cu care au contract, dintr-un singur loc, compară tarifele și pregătește oferte pentru clienți.",
+    text: "Pentru agenții: cauți hoteluri la toți furnizorii cu care ai contract, dintr-un singur loc, compari tarifele și pregătești oferte pentru clienți.",
   },
   {
     name: "ALVIREYA",
     href: "https://alvireya.webbinghub.io",
     host: "alvireya.webbinghub.io",
-    text: "Un concept de site pentru o agenție de turism, cu planificator de călătorii și rezervare. Agenția e inventată; planificatorul și rezervarea sunt demonstrații, nu se rezervă nimic.",
+    text: "Cum ar putea arăta site-ul unei agenții de turism, cu planificator de călătorii și rezervare online. E un concept: agenția e inventată, iar planificatorul și rezervarea sunt doar demonstrații. Nu se rezervă nimic.",
   },
   {
     name: "Soluții software",
     href: "mailto:mihai@webbinghub.io",
-    host: "Scrie-mi ce ai nevoie",
-    text: "Pentru ce nu acoperă cele de mai sus: integrări cu furnizorii și cu programele pe care le folosești deja, automatizări și aplicații făcute de la zero, după cum lucrează agenția ta.",
+    host: "Spune-mi de ce ai nevoie",
+    text: "Când ai nevoie de ceva ce nu există încă: integrări cu furnizorii și cu programele pe care le folosești deja, automatizări sau aplicații construite de la zero, pe felul în care lucrezi tu.",
   },
 ];
 
@@ -87,7 +87,7 @@ export default function MihaiTravelPage() {
             Mihai Cîra <span className={styles.sep} aria-hidden="true">·</span>{" "}
             <em>proiecte pentru turism</em>
           </h1>
-          <p className={styles.sub}>Fac aplicații pentru agenții de turism și ghizi. Aici sunt toate, pe scurt.</p>
+          <p className={styles.sub}>Construiesc software pentru turism, pentru agenții și pentru ghizi. Mai jos găsești tot ce am făcut, pe scurt.</p>
         </header>
 
         <ol className={styles.list}>
