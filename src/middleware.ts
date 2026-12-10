@@ -1,6 +1,9 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { locales, defaultLocale, retiredLocales, singleLocalePages, isBlogPath, type Locale } from '@/i18n/config';
 
+// Mihai's personal page (Romanian, not a WebbingHUB company page): served as is, no locale prefix
+const UNPREFIXED_PAGES = new Set(['/mihai-travel']);
+
 export function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl;
 
@@ -13,6 +16,9 @@ export function middleware(request: NextRequest) {
   ) {
     return NextResponse.next();
   }
+
+  // Pages that live outside the locale system, at their own address
+  if (UNPREFIXED_PAGES.has(pathname.replace(/\/+$/, ''))) return NextResponse.next();
 
   const [, first = '', ...rest] = pathname.split('/');
   const restPath = rest.length ? `/${rest.join('/')}` : '';

@@ -42,5 +42,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }
   }
 
+  // Mihai's personal page: Romanian only, outside the locale system
+  entries.push({
+    url: `${BASE}/mihai-travel`,
+    lastModified: now,
+    changeFrequency: "monthly",
+    priority: 0.6,
+  });
+
   return entries;
 }

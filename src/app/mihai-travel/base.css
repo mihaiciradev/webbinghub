@@ -1,0 +1,33 @@
+/*
+ * Base styles for /mihai-travel. This page lives outside [locale], and the site's
+ * globals.css only reaches pages through [locale]/layout.tsx, so the tokens and
+ * resets it uses are declared here. Values match globals.css.
+ */
+:root {
+  --white:       #ffffff;
+  --paper:       #faf8f5;
+  --ink:         #1c1917;
+  --ink2:        #44403c;
+  --ink3:        #78716c;
+  --gold:        #b8975a;
+  --gold-l:      #d4b47a;
+  --gold-bg:     #fdf6ec;
+  --gold-border: #eddfc5;
+  --line:        #e8e2d9;
+  --r:           6px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, p, ol, ul {
+  margin: 0;
+}
