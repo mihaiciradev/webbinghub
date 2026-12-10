@@ -5,7 +5,7 @@ import "../globals.css";
 import Header from "@/components/Header/header";
 import Footer from "@/components/Footer/Footer";
 import Cookies from "@/components/Cookies/Cookies";
-import AdsTag from "@/components/AdsTag/AdsTag";
+import AnalyticsTag from "@/components/AnalyticsTag/AnalyticsTag";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { Analytics } from "@vercel/analytics/react";
 import Script from "next/script";
@@ -146,7 +146,7 @@ export default function LocaleLayout({
       <body className={`${geistSans.variable} ${geistMono.variable} ${poppins.variable} ${montserrat.variable} ${cormorant.variable} ${jost.variable}`}>
         <SpeedInsights />
         <Cookies t={t.cookies} />
-        <AdsTag />
+        <AnalyticsTag />
         <Analytics />
         <ScrollReveal />
         <Header locale={locale} t={t.nav} />

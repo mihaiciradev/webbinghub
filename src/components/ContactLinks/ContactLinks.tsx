@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { trackContactConversion } from "@/lib/gtag";
+import { trackContactClick } from "@/lib/gtag";
 
 interface ContactLinksProps {
   emailLabel: string;
@@ -25,7 +25,7 @@ export default function ContactLinks({
     <>
       <Link
         href="mailto:hello@webbinghub.io"
-        onClick={trackContactConversion}
+        onClick={trackContactClick}
         className={s.contactRow}
       >
         <span className={s.contactIcon}>
@@ -55,7 +55,7 @@ export default function ContactLinks({
 
       <Link
         href="tel:+40776394784"
-        onClick={trackContactConversion}
+        onClick={trackContactClick}
         className={s.contactRow}
       >
         <span className={s.contactIcon}>
@@ -83,7 +83,7 @@ export default function ContactLinks({
       {whatsappLabel && (
         <Link
           href="https://wa.me/40776394784"
-          onClick={trackContactConversion}
+          onClick={trackContactClick}
           target="_blank"
           rel="noopener noreferrer"
           className={s.contactRow}
@@ -118,7 +118,7 @@ export default function ContactLinks({
 
       <Link
         href="https://www.youtube.com/@WEBBINGHUB"
-        onClick={trackContactConversion}
+        onClick={trackContactClick}
         target="_blank"
         rel="noopener noreferrer"
         className={s.contactRow}

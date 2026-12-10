@@ -2,7 +2,7 @@
 
 import styles from "./CTASection.module.css";
 import CTAMark from "./CTAMark";
-import { trackContactConversion } from "@/lib/gtag";
+import { trackContactClick } from "@/lib/gtag";
 import type { Translations } from "@/i18n/translations";
 
 export default function CTASection({ t }: { t: Translations["home"]["cta"] }) {
@@ -22,7 +22,7 @@ export default function CTASection({ t }: { t: Translations["home"]["cta"] }) {
         <div className={`${styles.right} reveal`}>
           <a
             href="mailto:hello@webbinghub.io"
-            onClick={trackContactConversion}
+            onClick={trackContactClick}
             className={styles.row}
           >
             <div className={styles.rowIcon}>✉️</div>
@@ -34,7 +34,7 @@ export default function CTASection({ t }: { t: Translations["home"]["cta"] }) {
 
           <a
             href="tel:+40776394784"
-            onClick={trackContactConversion}
+            onClick={trackContactClick}
             className={styles.row}
           >
             <div className={styles.rowIcon}>📞</div>
@@ -46,7 +46,7 @@ export default function CTASection({ t }: { t: Translations["home"]["cta"] }) {
 
           <a
             href="https://wa.me/40776394784"
-            onClick={trackContactConversion}
+            onClick={trackContactClick}
             target="_blank"
             rel="noopener noreferrer"
             className={styles.row}
@@ -60,7 +60,7 @@ export default function CTASection({ t }: { t: Translations["home"]["cta"] }) {
 
           <a
             href="https://www.youtube.com/@WEBBINGHUB"
-            onClick={trackContactConversion}
+            onClick={trackContactClick}
             target="_blank"
             rel="noopener noreferrer"
             className={styles.row}
@@ -89,7 +89,7 @@ export default function CTASection({ t }: { t: Translations["home"]["cta"] }) {
 
           <a
             href="mailto:hello@webbinghub.io"
-            onClick={trackContactConversion}
+            onClick={trackContactClick}
             className={styles.btnGold}
           >
             {t.button}

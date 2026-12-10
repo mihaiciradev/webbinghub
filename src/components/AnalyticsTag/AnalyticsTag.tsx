@@ -4,16 +4,17 @@ import { useEffect, useState } from "react";
 import Script from "next/script";
 import { getCookieConsentValue } from "react-cookie-consent";
 
-const ADS_ID = "AW-17874820921";
+// GA4 web stream "webbinghub-website"
+const GA_ID = "G-6WYGRGS6LL";
 
 // Fired by the cookie banner when the visitor clicks Accept
 export const CONSENT_ACCEPTED_EVENT = "wh-consent-accepted";
 
 /**
- * Google Ads tag, loaded only after the visitor accepts cookies.
+ * Google Analytics 4, loaded only after the visitor accepts cookies.
  * Nothing from googletagmanager.com is requested before that.
  */
-export default function AdsTag() {
+export default function AnalyticsTag() {
   const [granted, setGranted] = useState(false);
 
   useEffect(() => {
@@ -30,12 +31,12 @@ export default function AdsTag() {
 
   return (
     <>
-      <Script src={`https://www.googletagmanager.com/gtag/js?id=${ADS_ID}`} strategy="afterInteractive" />
-      <Script id="gtag-aw" strategy="afterInteractive">{`
+      <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} strategy="afterInteractive" />
+      <Script id="gtag-ga4" strategy="afterInteractive">{`
         window.dataLayer = window.dataLayer || [];
         function gtag(){dataLayer.push(arguments);}
         gtag('js', new Date());
-        gtag('config', '${ADS_ID}');
+        gtag('config', '${GA_ID}');
       `}</Script>
     </>
   );

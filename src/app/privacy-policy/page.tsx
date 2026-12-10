@@ -6,7 +6,7 @@ export default function PrivacyPolicy() {
     <main className={styles.main}>
       <div className={styles.inner}>
         <h1>Privacy Policy</h1>
-        <p className={styles.updated}>Last updated: 3 November 2026</p>
+        <p className={styles.updated}>Last updated: 10 December 2026</p>
 
         <section>
           <h2>1. Who we are</h2>
@@ -62,16 +62,14 @@ export default function PrivacyPolicy() {
               the site is used and how it performs.
             </li>
             <li>
-              <strong>Advertising tag.</strong> If you press Accept on the
-              cookie banner, the page loads Google&apos;s tag for ads account
-              AW-17874820921 from googletagmanager.com. That tag can store
-              cookies and tell Google which page you opened. Until you accept,
-              and if you decline, the tag is not added to the page.
+              <strong>Google Analytics.</strong> If you press Accept on the
+              cookie banner, the page loads Google Analytics 4 (measurement ID
+              G-6WYGRGS6LL) from googletagmanager.com. It sets cookies to tell
+              visits apart and records the pages you open and the contact links
+              you use (email, phone, WhatsApp or a call booking). Until you
+              accept, and if you decline, the tag is not added to the page.
             </li>
           </ul>
-          <p>
-            This site does not load a Google Analytics 4 measurement tag.
-          </p>
         </section>
 
         <section>
@@ -83,7 +81,8 @@ export default function PrivacyPolicy() {
               the Vercel usage and performance data.
             </li>
             <li>
-              To measure advertising, only after you accept the cookie banner.
+              To count visits and see which contact links are used, with Google
+              Analytics, only after you accept the cookie banner.
             </li>
           </ul>
         </section>
@@ -94,12 +93,12 @@ export default function PrivacyPolicy() {
           <ul>
             <li>
               <strong>CookieConsent.</strong> Set when you press Accept or
-              Decline. It remembers that choice. The Google Ads tag loads only
+              Decline. It remembers that choice. Google Analytics loads only
               when this cookie records Accept.
             </li>
             <li>
-              <strong>Google Ads cookies.</strong> Set by Google&apos;s tag
-              after you accept. They are not set if you decline or if you have
+              <strong>Google Analytics cookies (_ga, _ga_*).</strong> Set by
+              Google&apos;s tag after you accept. They are not set if you decline or if you have
               not chosen yet.
             </li>
             <li>
@@ -110,10 +109,10 @@ export default function PrivacyPolicy() {
             </li>
           </ul>
           <p>
-            Vercel Web Analytics and Speed Insights run without that advertising
-            tag. You can change your mind by deleting the CookieConsent cookie
-            and reloading the page. The ads tag then stays off until you accept
-            again.
+            Vercel Web Analytics and Speed Insights run without Google
+            Analytics. You can change your mind by deleting the CookieConsent
+            cookie and reloading the page. Google Analytics then stays off until
+            you accept again.
           </p>
         </section>
 

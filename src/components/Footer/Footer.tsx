@@ -5,7 +5,7 @@ import styles from "./Footer.module.css";
 import fullLogoGold from "@/new/full_logo_gold.svg";
 import type { BlogLocale } from "@/i18n/config";
 import type { Translations } from "@/i18n/translations";
-import { trackContactConversion } from "@/lib/gtag";
+import { trackContactClick } from "@/lib/gtag";
 import { localizedHref, marketingLocale } from "@/i18n/utils";
 import FooterEmail from "./FooterEmail";
 
@@ -32,20 +32,20 @@ export default function Footer({ locale, t }: FooterProps) {
           <p className={styles.contact}>
             <a
               href="mailto:hello@webbinghub.io"
-              onClick={trackContactConversion}
+              onClick={trackContactClick}
             >
               hello@webbinghub.io
             </a>
           </p>
           <p className={styles.contact}>
-            <a href="tel:+40776394784" onClick={trackContactConversion}>
+            <a href="tel:+40776394784" onClick={trackContactClick}>
               +40 776 394 784
             </a>
           </p>
           <p className={styles.contact}>
             <a
               href="https://wa.me/40776394784"
-              onClick={trackContactConversion}
+              onClick={trackContactClick}
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -55,7 +55,7 @@ export default function Footer({ locale, t }: FooterProps) {
           <p className={styles.contact}>
             <a
               href="https://www.youtube.com/@WEBBINGHUB"
-              onClick={trackContactConversion}
+              onClick={trackContactClick}
               target="_blank"
               rel="noopener noreferrer"
             >

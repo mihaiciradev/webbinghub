@@ -528,11 +528,11 @@ const en: Translations = {
   },
   cookies: {
     title:       'We use cookies',
-    text:        'If you accept, this page loads a Google Ads tag. If you decline, that tag stays off. Your choice is stored in a cookie.',
+    text:        'If you accept, this page loads Google Analytics, which sets cookies to count visits. If you decline, it stays off. Your choice is stored in a cookie.',
     accept:      'Accept',
     decline:     'Decline',
-    ariaAccept:  'Accept and load the Google Ads tag',
-    ariaDecline: 'Decline the Google Ads tag',
+    ariaAccept:  'Accept and load Google Analytics',
+    ariaDecline: 'Decline Google Analytics',
   },
   emailForm: {
     send:      'Send',
@@ -884,11 +884,11 @@ const ro: Translations = {
   },
   cookies: {
     title:       'Folosim cookie-uri',
-    text:        'Dacă accepți, pagina încarcă scriptul Google Ads. Dacă refuzi, scriptul rămâne oprit. Alegerea se păstrează într-un cookie.',
+    text:        'Dacă accepți, pagina încarcă Google Analytics, care folosește cookie-uri ca să numere vizitele. Dacă refuzi, rămâne oprit. Alegerea se păstrează într-un cookie.',
     accept:      'Acceptă',
     decline:     'Refuză',
-    ariaAccept:  'Acceptă și încarcă scriptul Google Ads',
-    ariaDecline: 'Refuză scriptul Google Ads',
+    ariaAccept:  'Acceptă și încarcă Google Analytics',
+    ariaDecline: 'Refuză Google Analytics',
   },
   emailForm: {
     send:      'Trimite',

@@ -1,6 +1,6 @@
 "use client";
 import CookieConsent from "react-cookie-consent";
-import { CONSENT_ACCEPTED_EVENT } from "@/components/AdsTag/AdsTag";
+import { CONSENT_ACCEPTED_EVENT } from "@/components/AnalyticsTag/AnalyticsTag";
 import type { Translations } from "@/i18n/translations";
 
 export default function Cookies({ t }: { t: Translations["cookies"] }) {
