@@ -450,6 +450,13 @@ const en: Translations = {
       articleCount: (n) => `${n} article${n !== 1 ? 's' : ''}`,
       inEnglish: null,
       posts: {
+        'finding-tour-guides-for-travel-agencies': {
+          title: "Finding the Right Tour Guide Shouldn't Depend on Knowing the Right Person",
+          date: '17 December 2026',
+          readTime: '6 min read',
+          excerpt: 'Agencies find guides through contacts, WhatsApp groups and recommendations. That works until you need a specific language, area or date. What to check, and what to agree.',
+          tags: ['Tour guides', 'Operations', 'Travel agencies'],
+        },
         'travel-agency-website-is-not-a-brochure': {
           title: "Your Travel Agency's Website Is Not a Brochure",
           date: '8 December 2026',
@@ -806,6 +813,13 @@ const ro: Translations = {
       articleCount: (n) => (n === 1 ? '1 articol' : `${n} articole`),
       inEnglish:   null,
       posts: {
+        'finding-tour-guides-for-travel-agencies': {
+          title: 'Ghidul potrivit nu ar trebui să depindă de cine cunoști',
+          date: '17 decembrie 2026',
+          readTime: '6 min de citit',
+          excerpt: 'Agențiile găsesc ghizi prin cunoștințe, grupuri de WhatsApp și recomandări. Merge până ai nevoie de o anumită limbă, zonă sau dată. Ce să verifici și ce să stabilești.',
+          tags: ['Ghizi de turism', 'Operațiuni', 'Agenții de turism'],
+        },
         'travel-agency-website-is-not-a-brochure': {
           title: 'Site-ul agenției tale de turism nu e o broșură',
           date: '8 decembrie 2026',

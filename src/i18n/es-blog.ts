@@ -16,6 +16,14 @@ export const esBlog: Translations['pages']['blog'] = {
   articleCount: (n) => (n === 1 ? '1 artículo' : `${n} artículos`),
   inEnglish: null,
   posts: {
+    'finding-tour-guides-for-travel-agencies': {
+      title: 'Encontrar al guía adecuado no debería depender de conocer a la persona adecuada',
+      date: '17 de diciembre de 2026',
+      readTime: '6 min de lectura',
+      excerpt:
+        'Las agencias encuentran guías por contactos, grupos de WhatsApp y recomendaciones. Funciona hasta que hace falta un idioma, una zona o una fecha concretos. Qué comprobar y qué acordar.',
+      tags: ['Guías turísticos', 'Operaciones', 'Agencias de viajes'],
+    },
     'travel-agency-website-is-not-a-brochure': {
       title: 'La web de tu agencia de viajes no es un folleto',
       date: '8 de diciembre de 2026',
