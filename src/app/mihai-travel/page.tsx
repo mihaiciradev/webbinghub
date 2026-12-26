@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Cormorant, Jost } from "next/font/google";
-// Tokens and resets for this page; outside [locale], globals.css is never loaded (see base.css)
-import "./base.css";
+// Tokens and resets for pages outside [locale], where globals.css is never loaded (see standalone.css)
+import "../standalone.css";
 import styles from "./page.module.css";
 
 // Mihai's personal page, in Romanian. It lives outside the [locale] layout on purpose:
