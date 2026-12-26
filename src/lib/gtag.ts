@@ -17,7 +17,7 @@ function contactMethod(href: string): string {
   if (href.startsWith("mailto:")) return "email";
   if (href.startsWith("tel:")) return "phone";
   if (href.includes("wa.me") || href.includes("whatsapp")) return "whatsapp";
-  if (href.includes("calendly.com")) return "calendly";
+  if (href.includes("cal.com")) return "booking";
   if (href.includes("youtube.com")) return "youtube";
   return "other";
 }

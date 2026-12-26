@@ -2,7 +2,7 @@ import styles from "./AiOfferSection.module.css";
 import TrackedCTA from "@/components/TrackedCTA/TrackedCTA";
 import type { Translations } from "@/i18n/translations";
 
-const CALENDLY = "https://calendly.com/ciramihai-proton/30min";
+const BOOKING_URL = "https://cal.com/mihai-cira-anp5ey/webbinghub-mihai";
 
 export default function AiOfferSection({ t }: { t: Translations["home"]["ai"] }) {
   return (
@@ -11,7 +11,7 @@ export default function AiOfferSection({ t }: { t: Translations["home"]["ai"] })
       <h2 className={styles.heading}>{t.heading}</h2>
       <p className={styles.body}>{t.body}</p>
       <TrackedCTA
-        href={CALENDLY}
+        href={BOOKING_URL}
         className={styles.button}
         external
         aria-label={t.buttonAria}
