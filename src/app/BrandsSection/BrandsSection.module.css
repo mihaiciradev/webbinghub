@@ -260,6 +260,37 @@
 .travel:hover .browser { box-shadow: 0 36px 90px -30px rgba(28, 25, 23, 0.55); }
 .travel:hover .img { transform: scale(1.025); }
 
+/* ── ghidu.ro: the TRAVEL layout, mirrored ─── */
+.flip { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
+.flip .browser { order: -1; }
+
+.factsTitle {
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink3);
+  margin-bottom: 0.6rem;
+}
+.facts {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.8rem;
+  max-width: 52ch;
+}
+.facts li {
+  padding: 0.7rem 0;
+  border-top: 1px solid var(--line);
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: var(--ink2);
+}
+.facts li:last-child { border-bottom: 1px solid var(--line); }
+.facts strong {
+  font-weight: 600;
+  color: var(--ink);
+}
+
 /* ── APETIT + ALVIREYA: a matched pair ─────── */
 .pair {
   display: grid;

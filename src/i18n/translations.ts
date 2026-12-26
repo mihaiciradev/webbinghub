@@ -61,6 +61,7 @@ export type Translations = {
       intro: string;
       travel: WorkItem & { steps: string[]; note: string };
       apetit: WorkItem;
+      ghidu: WorkItem & { factsTitle: string; facts: string[] };
       alvireya: WorkItem & { note: string };
       closing: { text: string; link: string };
     };
@@ -71,6 +72,8 @@ export type Translations = {
         role: string;
         company: string;
         companyHref?: string;
+        linkLabel?: string;
+        linkHref?: string;
       }>;
     };
     film: {
@@ -267,7 +270,7 @@ const en: Translations = {
       label:     'What we have built',
       heading:   'Different challenges.',
       headingEm: 'Purpose-built solutions.',
-      intro:     'Two products we build and maintain for specific industries, and one concept that shows how far a customer-facing site can go.',
+      intro:     'Three products we build and maintain for specific industries, and one concept that shows how far a customer-facing site can go.',
       travel: {
         kind:     'Product · Hotel distribution',
         tagline:  'One platform. Multiple hotel suppliers.',
@@ -292,6 +295,20 @@ const en: Translations = {
         ctaAria:  'Explore APETIT by WebbingHUB on apetit.webbinghub.io (opens in a new tab)',
         imageAlt: 'APETIT in use: the kitchen screen with two confirmed table orders, and a guest’s phone after adding a pizza from the menu',
       },
+      ghidu: {
+        kind:       'Product · Tour guides',
+        tagline:    'Travel agencies and tour guides, in one place.',
+        body:       'Agencies search for guides by language and area, then talk to them directly, with no commission. Guides create their profile for free, and every agency is checked before it can see their contact details.',
+        factsTitle: 'Before the official launch',
+        facts: [
+          'Over 50 sign-ups in the first week',
+          'Guides for every county in Romania',
+          'Guides for 90% of European countries',
+        ],
+        cta:        'Visit ghidu.ro',
+        ctaAria:    'Visit ghidu.ro by WebbingHUB (opens in a new tab)',
+        imageAlt:   'The ghidu.ro homepage, where travel agencies find tour guides',
+      },
       alvireya: {
         kind:     'Concept · Design and frontend',
         tagline:  'A glimpse into the future of travel websites.',
@@ -314,7 +331,9 @@ const en: Translations = {
           ],
           name: 'Andrew',
           role: 'CTO',
-          company: 'Nautil & Entrepreneur',
+          company: 'Nautil (Paris, France) & Entrepreneur',
+          linkLabel: 'Recommendation on LinkedIn',
+          linkHref: 'https://www.linkedin.com/in/mihaicira/',
         },
         {
           paragraphs: [
@@ -630,7 +649,7 @@ const ro: Translations = {
       label:     'Ce am construit',
       heading:   'Probleme diferite.',
       headingEm: 'Soluții gândite pentru fiecare.',
-      intro:     'Două produse pe care le dezvoltăm și le întreținem pentru industrii anume, și un concept care arată cât de departe poate merge un site pentru clienți.',
+      intro:     'Trei produse pe care le dezvoltăm și le întreținem pentru industrii anume, și un concept care arată cât de departe poate merge un site pentru clienți.',
       travel: {
         kind:     'Produs · Distribuție hotelieră',
         tagline:  'O singură platformă. Mai mulți furnizori de hoteluri.',
@@ -655,6 +674,20 @@ const ro: Translations = {
         ctaAria:  'Descoperă APETIT by WebbingHUB pe apetit.webbinghub.io (se deschide într-un tab nou)',
         imageAlt: 'APETIT în folosință: ecranul din bucătărie cu două comenzi confirmate de la mese și telefonul unui client după ce a adăugat o pizza din meniu',
       },
+      ghidu: {
+        kind:       'Produs · Ghizi de turism',
+        tagline:    'Agenții de turism și ghizi, într-un singur loc.',
+        body:       'Agențiile caută ghizi după limbă și zonă, apoi vorbesc direct cu ei, fără comision. Ghizii își fac profilul gratuit, iar fiecare agenție e verificată înainte să le vadă datele de contact.',
+        factsTitle: 'Înainte de lansarea oficială',
+        facts: [
+          'Peste 50 de înscrieri în prima săptămână',
+          'Ghizi pentru toate județele României',
+          'Ghizi pentru 90% dintre țările Europei',
+        ],
+        cta:        'Vezi ghidu.ro',
+        ctaAria:    'Vezi ghidu.ro by WebbingHUB (se deschide într-un tab nou)',
+        imageAlt:   'Prima pagină ghidu.ro, unde agențiile de turism găsesc ghizi',
+      },
       alvireya: {
         kind:     'Concept · Design și frontend',
         tagline:  'O privire spre viitorul site-urilor de turism.',
@@ -677,7 +710,9 @@ const ro: Translations = {
           ],
           name: 'Andrew',
           role: 'CTO',
-          company: 'Nautil și antreprenor',
+          company: 'Nautil (Paris, Franța) și antreprenor',
+          linkLabel: 'Recomandarea pe LinkedIn',
+          linkHref: 'https://www.linkedin.com/in/mihaicira/',
         },
         {
           paragraphs: [

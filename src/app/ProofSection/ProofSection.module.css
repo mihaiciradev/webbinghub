@@ -40,6 +40,27 @@
   text-underline-offset: 0.15em;
 }
 
+.source {
+  margin-top: 0.4rem;
+  font-size: 0.82rem;
+}
+.source a {
+  color: var(--ink3);
+  text-decoration: underline;
+  text-decoration-color: var(--line);
+  text-underline-offset: 0.2em;
+  transition: color 0.2s, text-decoration-color 0.2s;
+}
+.source a:hover {
+  color: var(--gold);
+  text-decoration-color: currentColor;
+}
+.source a:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
 @media (max-width: 960px) {
   .proof {
     padding: 3rem 1.5rem;

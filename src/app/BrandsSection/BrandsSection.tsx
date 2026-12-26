@@ -76,6 +76,60 @@ export default function BrandsSection({
         </figure>
       </article>
 
+      {/* Same layout as the TRAVEL card, with the picture on the other side */}
+      <article className={`${styles.card} ${styles.travel} ${styles.flip} reveal`}>
+        <div className={styles.travelText}>
+          <div className={styles.meta}>
+            <h3 className={styles.name}>
+              ghidu.ro <span className={styles.by}>by WebbingHUB</span>
+            </h3>
+            <p className={styles.kind}>{t.ghidu.kind}</p>
+          </div>
+          <p className={styles.tagline}>{t.ghidu.tagline}</p>
+          <p className={styles.body}>{t.ghidu.body}</p>
+          <p className={styles.factsTitle}>{t.ghidu.factsTitle}</p>
+          <ul className={styles.facts}>
+            {t.ghidu.facts.map((fact) => (
+              <li key={fact}>
+                {/* Numbers a touch stronger than the words around them */}
+                {fact.split(/(\d+%?)/).map((part, i) =>
+                  /^\d+%?$/.test(part) ? <strong key={i}>{part}</strong> : part,
+                )}
+              </li>
+            ))}
+          </ul>
+          <a
+            href="https://ghidu.ro"
+            className={styles.cta}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={t.ghidu.ctaAria}
+          >
+            {t.ghidu.cta} <span className={styles.arrow} aria-hidden="true">→</span>
+          </a>
+        </div>
+        <figure className={styles.browser}>
+          <div className={styles.browserBar} aria-hidden="true">
+            <span className={styles.dots}>
+              <i />
+              <i />
+              <i />
+            </span>
+            <span className={styles.url}>ghidu.ro</span>
+          </div>
+          <div className={styles.shot}>
+            <Image
+              src="/work/ghidu.webp"
+              alt={t.ghidu.imageAlt}
+              width={1440}
+              height={900}
+              sizes="(max-width: 960px) 100vw, 58vw"
+              className={styles.img}
+            />
+          </div>
+        </figure>
+      </article>
+
       <div className={`${styles.pair} brands-grid`}>
         <article className={`${styles.card} ${styles.apetit} reveal`}>
           <div className={styles.apetitShot}>

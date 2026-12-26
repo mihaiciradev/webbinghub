@@ -33,6 +33,13 @@ export default function ProofSection({
             )}
             .
           </p>
+          {item.linkHref && item.linkLabel && (
+            <p className={styles.source}>
+              <a href={item.linkHref} target="_blank" rel="noopener noreferrer">
+                {item.linkLabel} <span aria-hidden="true">↗</span>
+              </a>
+            </p>
+          )}
         </div>
       ))}
     </section>
