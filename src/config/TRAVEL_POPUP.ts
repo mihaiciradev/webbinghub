@@ -4,4 +4,4 @@
  */
 export const TRAVEL_POPUP = true;
 
-export const TRAVEL_SITE_URL = "https://travel.webbinghub.io";
+export const TRAVEL_SITE_URL = "https://miradoro.webbinghub.io";

@@ -8,7 +8,7 @@ const copy = {
   ro: {
     seoTitle: "Schimbări de preț la hotel, înainte și după rezervare",
     description:
-      "Cum tratează WebbingHUB Travel o schimbare de preț la hotel: un tarif echivalent mai ieftin când agentul rezervă, apoi o urmărire a scăderii până se termină anularea gratuită.",
+      "Cum tratează Miradoro o schimbare de preț la hotel: un tarif echivalent mai ieftin când agentul rezervă, apoi o urmărire a scăderii până se termină anularea gratuită.",
     h1: "Prețul hotelului s-a schimbat. Ce face motorul de rezervări înainte și după rezervare.",
     section: "Tehnologie de travel",
     keywords:
@@ -19,12 +19,12 @@ const copy = {
     date: "5 noiembrie 2026",
     updated: "Actualizat 10 noiembrie 2026",
     read: "8 min de citit",
-    lead: "În WebbingHUB Travel, prețul unui hotel se tratează în două momente. Când agentul apasă Book, pagina confirmă tariful și caută unul echivalent, care costă mai puțin. După ce rezervarea e confirmată, continuă să caute până când sejurul nu mai poate fi anulat gratuit.",
+    lead: "În Miradoro, prețul unui hotel se tratează în două momente. Când agentul apasă Book, pagina confirmă tariful și caută unul echivalent, care costă mai puțin. După ce rezervarea e confirmată, continuă să caute până când sejurul nu mai poate fi anulat gratuit.",
   },
   es: {
     seoTitle: "Cambios de precio de hotel, antes y después de reservar",
     description:
-      "Cómo trata WebbingHUB Travel un cambio de precio de hotel: una tarifa equivalente más barata cuando el agente reserva, y luego una vigilancia de la bajada hasta que termina la cancelación gratuita.",
+      "Cómo trata Miradoro un cambio de precio de hotel: una tarifa equivalente más barata cuando el agente reserva, y luego una vigilancia de la bajada hasta que termina la cancelación gratuita.",
     h1: "El precio del hotel cambió. Qué hace el motor de reservas antes y después de reservar.",
     section: "Tecnología de viajes",
     keywords:
@@ -35,7 +35,7 @@ const copy = {
     date: "5 de noviembre de 2026",
     updated: "Actualizado el 10 de noviembre de 2026",
     read: "8 min de lectura",
-    lead: "En WebbingHUB Travel, el precio de un hotel se trata en dos momentos. Cuando el agente pulsa Book, la página confirma esa tarifa y busca una equivalente que cueste menos. Después de confirmar la reserva, sigue buscando hasta que la estancia ya no se puede cancelar gratis.",
+    lead: "En Miradoro, el precio de un hotel se trata en dos momentos. Cuando el agente pulsa Book, la página confirma esa tarifa y busca una equivalente que cueste menos. Después de confirmar la reserva, sigue buscando hasta que la estancia ya no se puede cancelar gratis.",
   },
 } as const;
 
@@ -155,7 +155,7 @@ export function PriceTranslation({ locale }: { locale: "ro" | "es" }) {
                 <p>
                   Un timeout nu e dovada că rezervarea a eșuat.{" "}
                   <a href="https://developers.expediagroup.com/rapid/lodging/reference/error-responses" target="_blank" rel="noopener noreferrer">Documentația Rapid de la Expedia</a>{" "}
-                  descrie un timeout sau un răspuns 5xx care poate apărea după ce o rezervare a fost creată, și recomandă să recuperezi încercarea aia înainte să trimiți o altă rezervare. Asta e starea de rezervare a unui furnizor, separată de comparația de preț din WebbingHUB Travel. Un text mai lung despre{" "}
+                  descrie un timeout sau un răspuns 5xx care poate apărea după ce o rezervare a fost creată, și recomandă să recuperezi încercarea aia înainte să trimiți o altă rezervare. Asta e starea de rezervare a unui furnizor, separată de comparația de preț din Miradoro. Un text mai lung despre{" "}
                   <Link href={`/${locale}/blog/hotel-supplier-api-failure-booking-platform`}>timeout-uri la furnizor și recuperare</Link>{" "}
                   e publicat separat.
                 </p>
@@ -163,14 +163,14 @@ export function PriceTranslation({ locale }: { locale: "ro" | "es" }) {
                 <p>Tariful pe care agentul a dat clic prima dată e verificat la furnizorul lui înainte să fie rezervat cineva. Un preț mai ieftin se arată doar când camera, regimul și anularea se potrivesc în continuare. După confirmare, urmărirea se termină când se termină anularea gratuită. Agentul confirmă fiecare pas al unei schimbări, iar rezervarea originală rămâne până când noul furnizor a confirmat.</p>
                 <p>
                   Pentru echipele care lucrează la sisteme de rezervări și conexiuni cu furnizori,{" "}
-                  <a href="https://travel.webbinghub.io" target="_blank" rel="noopener noreferrer">WebbingHUB Travel</a>{" "}
+                  <a href="https://miradoro.webbinghub.io" target="_blank" rel="noopener noreferrer">Miradoro</a>{" "}
                   se ocupă de stratul de integrare și de realitățile operaționale din spatele distribuției hoteliere.
                 </p>
                 <h3>Sursă</h3>
                 <ul className={styles.sources}>
                   <li>
                     <a href="https://developers.expediagroup.com/rapid/lodging/reference/error-responses" target="_blank" rel="noopener noreferrer">Expedia Group, Rapid API common error responses</a>
-                    <span className={styles.sourceNote}>Un timeout sau un 5xx poate urma unei rezervări care există deja. Recupereaz-o înainte să rezervi din nou. Asta descrie furnizorul, nu WebbingHUB Travel.</span>
+                    <span className={styles.sourceNote}>Un timeout sau un 5xx poate urma unei rezervări care există deja. Recupereaz-o înainte să rezervi din nou. Asta descrie furnizorul, nu Miradoro.</span>
                   </li>
                 </ul>
               </>
@@ -245,7 +245,7 @@ export function PriceTranslation({ locale }: { locale: "ro" | "es" }) {
                 <p>
                   Un timeout no es prueba de que la reserva falló.{" "}
                   <a href="https://developers.expediagroup.com/rapid/lodging/reference/error-responses" target="_blank" rel="noopener noreferrer">La documentación Rapid de Expedia</a>{" "}
-                  describe un timeout o una respuesta 5xx que puede ocurrir después de creada una reserva, y aconseja recuperar ese intento antes de enviar otra reserva. Eso es el estado de reserva de un proveedor, aparte de la comparación de precio en WebbingHUB Travel. Un texto más largo sobre{" "}
+                  describe un timeout o una respuesta 5xx que puede ocurrir después de creada una reserva, y aconseja recuperar ese intento antes de enviar otra reserva. Eso es el estado de reserva de un proveedor, aparte de la comparación de precio en Miradoro. Un texto más largo sobre{" "}
                   <Link href={`/${locale}/blog/hotel-supplier-api-failure-booking-platform`}>timeouts de proveedor y recuperación</Link>{" "}
                   está publicado aparte.
                 </p>
@@ -253,14 +253,14 @@ export function PriceTranslation({ locale }: { locale: "ro" | "es" }) {
                 <p>La tarifa en la que el agente hizo clic primero se comprueba con su proveedor antes de que se reserve a nadie. Un precio más barato se muestra solo cuando la habitación, el régimen y la cancelación siguen coincidiendo. Tras la confirmación, la vigilancia termina cuando termina la cancelación gratuita. El agente confirma cada paso de un cambio, y la reserva original se mantiene hasta que el proveedor nuevo ha confirmado.</p>
                 <p>
                   Para equipos que trabajan en sistemas de reservas y conexiones con proveedores,{" "}
-                  <a href="https://travel.webbinghub.io" target="_blank" rel="noopener noreferrer">WebbingHUB Travel</a>{" "}
+                  <a href="https://miradoro.webbinghub.io" target="_blank" rel="noopener noreferrer">Miradoro</a>{" "}
                   se centra en la capa de integración y en las realidades operativas detrás de la distribución hotelera.
                 </p>
                 <h3>Fuente</h3>
                 <ul className={styles.sources}>
                   <li>
                     <a href="https://developers.expediagroup.com/rapid/lodging/reference/error-responses" target="_blank" rel="noopener noreferrer">Expedia Group, Rapid API common error responses</a>
-                    <span className={styles.sourceNote}>Un timeout o un 5xx puede seguir a una reserva que ya existe. Recupérala antes de reservar otra vez. Esto describe al proveedor, no a WebbingHUB Travel.</span>
+                    <span className={styles.sourceNote}>Un timeout o un 5xx puede seguir a una reserva que ya existe. Recupérala antes de reservar otra vez. Esto describe al proveedor, no a Miradoro.</span>
                   </li>
                 </ul>
               </>

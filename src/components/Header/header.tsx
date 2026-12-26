@@ -39,12 +39,12 @@ export default function Header({ locale, t }: HeaderProps) {
         <li><Link href={`/${locale}/blog`}>{t.blog}</Link></li>
         <li>
           <a
-            href="https://travel.webbinghub.io/"
+            href="https://miradoro.webbinghub.io/"
             target="_blank"
             rel="noopener noreferrer"
             className={styles.travelLink}
           >
-            Travel ↗
+            Miradoro ↗
           </a>
         </li>
       </ul>

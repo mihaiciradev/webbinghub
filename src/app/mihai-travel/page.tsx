@@ -59,10 +59,10 @@ const PROJECTS: Project[] = [
     ),
   },
   {
-    name: "TRAVEL",
-    href: "https://travel.webbinghub.io",
-    host: "travel.webbinghub.io",
-    text: "Pentru agenții: cauți hoteluri la toți furnizorii cu care ai contract, dintr-un singur loc, compari tarifele și pregătești oferte pentru clienți.",
+    name: "Miradoro",
+    href: "https://miradoro.webbinghub.io",
+    host: "miradoro.webbinghub.io",
+    text: "Pentru agenții mici: cauți hoteluri la toți furnizorii tăi deodată, trimiți clientului oferta și faci rezervarea, contractul și factura din același loc.",
   },
   {
     name: "ALVIREYA",

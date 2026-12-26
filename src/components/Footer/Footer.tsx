@@ -97,11 +97,11 @@ export default function Footer({ locale, t }: FooterProps) {
           <ul className={styles.colLinks}>
             <li>
               <a
-                href="https://travel.webbinghub.io/"
+                href="https://miradoro.webbinghub.io/"
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                TRAVEL by WebbingHUB
+                Miradoro by WebbingHUB
               </a>
             </li>
             <li>

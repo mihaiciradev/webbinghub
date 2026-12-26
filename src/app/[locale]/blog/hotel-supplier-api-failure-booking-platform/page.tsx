@@ -406,8 +406,8 @@ export default function BlogPostPage({
               If a single supplier outage regularly takes search down, or if a booking timeout leads people to retry a mutation by hand, review <strong>failure isolation and reservation-state recovery</strong> before adding another integration.
             </p>
             <p>
-              <a href="https://travel.webbinghub.io" target="_blank" rel="noopener noreferrer">
-                WebbingHUB Travel
+              <a href="https://miradoro.webbinghub.io" target="_blank" rel="noopener noreferrer">
+                Miradoro
               </a>{" "}
               works in supplier connectivity and booking workflows. The useful start is one real exception the team cannot resolve.
             </p>

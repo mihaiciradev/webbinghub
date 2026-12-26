@@ -11,7 +11,7 @@ const BASE = "https://webbinghub.io";
 const POST_PATH = "/blog/can-claude-replace-travel-agency-software";
 const PUBLISHED = "2026-11-24";
 const REVIEWED = "2026-11-24";
-const TRAVEL_URL = "https://travel.webbinghub.io/";
+const MIRADORO_URL = "https://miradoro.webbinghub.io/";
 
 const SEO_TITLE = "Can Claude Replace Travel Agency Software? What AI Can Actually Do";
 const DESCRIPTION =
@@ -272,7 +272,7 @@ export default function BlogPostPage({
 
             <h2>Where a dedicated product fits</h2>
             <p>
-              Omnibeds by WebbingHUB (currently presented on our site as TRAVEL by WebbingHUB) is WebbingHUB&apos;s B2B software for travel agencies, not a travel agency and not a room reseller. Agencies use their own supplier contracts. Omnibeds searches across connected suppliers, maps duplicate hotels, compares rates, prepares multi-option quotes, rechecks the price before booking, books and cancels, and keeps a light record of bookings and clients. It is an extensible booking platform, built around how an agency operates. When the business needs another module or another integration, that can be developed for the requirement.
+              Miradoro by WebbingHUB is WebbingHUB&apos;s B2B software for travel agencies, not a travel agency and not a room reseller. Agencies use their own supplier contracts. Miradoro searches across connected suppliers, maps duplicate hotels, compares rates, prepares multi-option quotes, rechecks the price before booking, books and cancels, and keeps a light record of bookings and clients. It is an extensible booking platform, built around how an agency operates. When the business needs another module or another integration, that can be developed for the requirement.
             </p>
 
             <h2>The real question isn&apos;t whether AI can book a hotel</h2>
@@ -292,7 +292,7 @@ export default function BlogPostPage({
             </p>
             <p>
               Agencies that book through more than one supplier can{" "}
-              <a href={TRAVEL_URL} target="_blank" rel="noopener noreferrer">
+              <a href={MIRADORO_URL} target="_blank" rel="noopener noreferrer">
                 look at the product as it is presented today
               </a>
               .

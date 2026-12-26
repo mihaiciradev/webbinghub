@@ -458,7 +458,7 @@ export function SupplierTranslation({ locale }: { locale: "ro" | "es" }) {
             <p>{c.p27}</p>
             <p>{c.p28a}<strong>{c.p28b}</strong>{c.p28c}</p>
             <p>
-              <a href="https://travel.webbinghub.io" target="_blank" rel="noopener noreferrer">WebbingHUB Travel</a>
+              <a href="https://miradoro.webbinghub.io" target="_blank" rel="noopener noreferrer">Miradoro</a>
               {c.p29a}
             </p>
             <h3>{c.hSrc}</h3>

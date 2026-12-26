@@ -5,7 +5,7 @@ import styles from "@/app/blog/can-claude-replace-travel-agency-software/page.mo
 
 const POST_PATH = "/blog/can-claude-replace-travel-agency-software";
 const PUBLISHED = "2026-11-24";
-const TRAVEL_URL = "https://travel.webbinghub.io/";
+const MIRADORO_URL = "https://miradoro.webbinghub.io/";
 const BOOKING = "https://claude.com/marketplace/connectors/booking";
 const EXPEDIA = "https://claude.com/marketplace/connectors/expedia";
 const OTTO = "https://claude.com/marketplace/connectors/otto-travel";
@@ -314,11 +314,11 @@ export function ClaudeTranslation({ locale }: { locale: "ro" | "es" }) {
             <h2>{ro ? "Unde se potrivește un produs dedicat" : "Dónde encaja un producto dedicado"}</h2>
             <p>
               {ro
-                ? "Omnibeds by WebbingHUB (prezentat acum pe site-ul nostru ca TRAVEL by WebbingHUB) "
-                : "Omnibeds by WebbingHUB (presentado ahora en nuestro sitio como TRAVEL by WebbingHUB) "}
+                ? "Miradoro by WebbingHUB "
+                : "Miradoro by WebbingHUB "}
               {ro
-                ? "este software-ul B2B al WebbingHUB pentru agenții de turism, nu o agenție de turism și nu un revânzător de camere. Agențiile își folosesc propriile contracte cu furnizorii. Omnibeds caută la furnizorii conectați, mapează hotelurile duplicate, compară tarife, pregătește oferte cu mai multe opțiuni, reverifică prețul înainte de rezervare, rezervă și anulează și ține o evidență ușoară a rezervărilor și a clienților. Este o platformă de rezervări extensibilă, construită în jurul felului în care lucrează o agenție. Când afacerea are nevoie de un alt modul sau de o altă integrare, se poate dezvolta pentru cerința respectivă."
-                : "es el software B2B de WebbingHUB para agencias de viajes, no una agencia de viajes y no un revendedor de habitaciones. Las agencias usan sus propios contratos con proveedores. Omnibeds busca en los proveedores conectados, mapea hoteles duplicados, compara tarifas, prepara cotizaciones con varias opciones, vuelve a comprobar el precio antes de reservar, reserva y cancela, y guarda un registro ligero de reservas y clientes. Es una plataforma de reservas extensible, construida en torno a cómo opera una agencia. Cuando el negocio necesita otro módulo u otra integración, se puede desarrollar para ese requisito."}
+                ? "este software-ul B2B al WebbingHUB pentru agenții de turism, nu o agenție de turism și nu un revânzător de camere. Agențiile își folosesc propriile contracte cu furnizorii. Miradoro caută la furnizorii conectați, mapează hotelurile duplicate, compară tarife, pregătește oferte cu mai multe opțiuni, reverifică prețul înainte de rezervare, rezervă și anulează și ține o evidență ușoară a rezervărilor și a clienților. Este o platformă de rezervări extensibilă, construită în jurul felului în care lucrează o agenție. Când afacerea are nevoie de un alt modul sau de o altă integrare, se poate dezvolta pentru cerința respectivă."
+                : "es el software B2B de WebbingHUB para agencias de viajes, no una agencia de viajes y no un revendedor de habitaciones. Las agencias usan sus propios contratos con proveedores. Miradoro busca en los proveedores conectados, mapea hoteles duplicados, compara tarifas, prepara cotizaciones con varias opciones, vuelve a comprobar el precio antes de reservar, reserva y cancela, y guarda un registro ligero de reservas y clientes. Es una plataforma de reservas extensible, construida en torno a cómo opera una agencia. Cuando el negocio necesita otro módulo u otra integración, se puede desarrollar para ese requisito."}
             </p>
 
             <h2>{ro ? "Întrebarea reală nu e dacă AI-ul poate rezerva un hotel" : "La pregunta real no es si la IA puede reservar un hotel"}</h2>
@@ -356,7 +356,7 @@ export function ClaudeTranslation({ locale }: { locale: "ro" | "es" }) {
             </p>
             <p>
               {ro ? "Agențiile care rezervă prin mai mulți furnizori pot " : "Las agencias que reservan a través de más de un proveedor pueden "}
-              <Ext href={TRAVEL_URL}>
+              <Ext href={MIRADORO_URL}>
                 {ro ? "vedea produsul așa cum este prezentat azi" : "ver el producto tal como se presenta hoy"}
               </Ext>
               .

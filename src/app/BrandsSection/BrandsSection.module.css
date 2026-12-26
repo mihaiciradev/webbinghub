@@ -166,7 +166,7 @@
 .img,
 .imgCover { transition: transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1); }
 
-/* ── TRAVEL: the feature ──────────────────────── */
+/* ── Miradoro: the feature ──────────────────────── */
 .travel {
   display: grid;
   grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
@@ -257,10 +257,29 @@
   background: rgba(255, 255, 255, 0.06);
 }
 .shot { overflow: hidden; }
+
+/* ── Miradoro: its own serif wordmark and mark, not the spaced caps ─── */
+.miradoro {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: 1.6rem;
+  letter-spacing: 0;
+  color: #1f3d2b;
+}
+.miradoroMark {
+  width: 1.9rem;
+  height: 1.9rem;
+  flex-shrink: 0;
+}
+.miradoro .by { align-self: flex-end; margin: 0 0 0.3rem 0.1rem; }
+/* The screenshot is taller than 16:10; show the top of it, at the old card height */
+.shotMiradoro { aspect-ratio: 16 / 10; }
+.shotMiradoro .img { height: 100%; object-position: top left; }
 .travel:hover .browser { box-shadow: 0 36px 90px -30px rgba(28, 25, 23, 0.55); }
 .travel:hover .img { transform: scale(1.025); }
 
-/* ── ghidu.ro: the TRAVEL layout, mirrored ─── */
+/* ── ghidu.ro: the Miradoro layout, mirrored ─── */
 .flip { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
 .flip .browser { order: -1; }
 

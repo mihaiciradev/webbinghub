@@ -69,7 +69,7 @@ export const esBlog: Translations['pages']['blog'] = {
       date: '5 de noviembre de 2026',
       readTime: '8 min de lectura',
       excerpt:
-        'Al reservar, WebbingHUB Travel confirma la tarifa y busca una equivalente más barata. Tras la confirmación vigila una bajada hasta que termina la cancelación gratuita. El agente decide si cambia.',
+        'Al reservar, Miradoro confirma la tarifa y busca una equivalente más barata. Tras la confirmación vigila una bajada hasta que termina la cancelación gratuita. El agente decide si cambia.',
       tags: ['Reservas de hotel', 'Tarifas equivalentes', 'Cambios de precio'],
     },
     'maximize-website-visibility-google-search-console': {

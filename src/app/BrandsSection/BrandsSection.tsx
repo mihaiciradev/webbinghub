@@ -26,8 +26,19 @@ export default function BrandsSection({
       <article className={`${styles.card} ${styles.travel} reveal`}>
         <div className={styles.travelText}>
           <div className={styles.meta}>
-            <h3 className={styles.name}>
-              TRAVEL <span className={styles.by}>by WebbingHUB</span>
+            <h3 className={`${styles.name} ${styles.miradoro}`}>
+              <svg
+                className={styles.miradoroMark}
+                viewBox="0 0 64 64"
+                fill="none"
+                aria-hidden="true"
+              >
+                <path d="M7.9 33C13 26 19 26 25 32.5S37 34 47 26.5A20 20 0 0 1 7.9 33Z" fill="currentColor" />
+                <circle cx="31" cy="18" r="6" fill="#c9a45c" />
+                <circle cx="27" cy="27" r="20.5" stroke="currentColor" strokeWidth="5.5" />
+                <path d="M42.5 42.5L57 57" stroke="currentColor" strokeWidth="8" strokeLinecap="round" />
+              </svg>
+              Miradoro <span className={styles.by}>by WebbingHUB</span>
             </h3>
             <p className={styles.kind}>{t.travel.kind}</p>
           </div>
@@ -45,7 +56,7 @@ export default function BrandsSection({
           </ol>
           <p className={styles.note}>{t.travel.note}</p>
           <a
-            href="https://travel.webbinghub.io/"
+            href="https://miradoro.webbinghub.io/"
             className={styles.cta}
             target="_blank"
             rel="noopener noreferrer"
@@ -61,22 +72,22 @@ export default function BrandsSection({
               <i />
               <i />
             </span>
-            <span className={styles.url}>travel.webbinghub.io</span>
+            <span className={styles.url}>miradoro.webbinghub.io</span>
           </div>
-          <div className={styles.shot}>
+          <div className={`${styles.shot} ${styles.shotMiradoro}`}>
             <Image
-              src="/work/travel-platform.webp"
+              src={`/work/miradoro-search-${locale === "ro" ? "ro" : "en"}.webp`}
               alt={t.travel.imageAlt}
-              width={1600}
-              height={1000}
+              width={2560}
+              height={1960}
               sizes="(max-width: 960px) 100vw, 58vw"
-              className={styles.img}
+              className={`${styles.img} ${styles.imgCover}`}
             />
           </div>
         </figure>
       </article>
 
-      {/* Same layout as the TRAVEL card, with the picture on the other side */}
+      {/* Same layout as the Miradoro card, with the picture on the other side */}
       <article className={`${styles.card} ${styles.travel} ${styles.flip} reveal`}>
         <div className={styles.travelText}>
           <div className={styles.meta}>

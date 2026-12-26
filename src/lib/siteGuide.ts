@@ -35,9 +35,9 @@ export function siteGuide(locale: "en" | "ro"): SiteGuide {
     ],
     products: [
       {
-        label: "TRAVEL by WebbingHUB",
-        href: "https://travel.webbinghub.io/",
-        note: ro ? "Căutare și rezervare la mai mulți furnizori de hoteluri, pentru agenții" : "Hotel search and booking across several suppliers, for agencies",
+        label: "Miradoro by WebbingHUB",
+        href: "https://miradoro.webbinghub.io/",
+        note: ro ? "Software pentru agenții mici: hoteluri de la toți furnizorii, oferte și rezervări" : "Software for small travel agencies: hotels from every supplier, quotes and bookings",
       },
       {
         label: "ghidu.ro",

@@ -72,7 +72,7 @@ const organizationSchema = {
   ],
   sameAs: [
     "https://www.linkedin.com/company/webbinghub",
-    "https://travel.webbinghub.io/",
+    "https://miradoro.webbinghub.io/",
   ],
   hasOfferCatalog: {
     "@type": "OfferCatalog",

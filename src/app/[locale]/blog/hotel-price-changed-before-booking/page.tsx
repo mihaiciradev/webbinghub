@@ -14,7 +14,7 @@ const MODIFIED = "2026-11-10";
 
 const SEO_TITLE = "Hotel Price Changes Before and After Booking";
 const DESCRIPTION =
-  "How WebbingHUB Travel handles a hotel price change: an equivalent cheaper rate when the agent books, then a watch for a drop until free cancellation ends.";
+  "How Miradoro handles a hotel price change: an equivalent cheaper rate when the agent books, then a watch for a drop until free cancellation ends.";
 const H1 =
   "The hotel price changed. What the booking engine does before and after the booking.";
 
@@ -166,7 +166,7 @@ export default function BlogPostPage({
             </div>
             <h1 className={styles.title}>{H1}</h1>
             <p className={styles.lead}>
-              In WebbingHUB Travel, a hotel price is handled at two moments. When an agent presses Book, the page confirms that rate and looks for an equivalent one that costs less. After the booking is confirmed, it keeps looking until the stay can no longer be cancelled for free.
+              In Miradoro, a hotel price is handled at two moments. When an agent presses Book, the page confirms that rate and looks for an equivalent one that costs less. After the booking is confirmed, it keeps looking until the stay can no longer be cancelled for free.
             </p>
           </header>
 
@@ -285,7 +285,7 @@ export default function BlogPostPage({
               <a href="https://developers.expediagroup.com/rapid/lodging/reference/error-responses" target="_blank" rel="noopener noreferrer">
                 Expedia&apos;s Rapid documentation
               </a>{" "}
-              describes a timeout or a 5xx response that can occur after a reservation was created, and it advises retrieving that attempt before sending another booking. That is a supplier&apos;s booking status, separate from the price comparison in WebbingHUB Travel. A longer piece on{" "}
+              describes a timeout or a 5xx response that can occur after a reservation was created, and it advises retrieving that attempt before sending another booking. That is a supplier&apos;s booking status, separate from the price comparison in Miradoro. A longer piece on{" "}
               <Link href={`/${locale}/blog/hotel-supplier-api-failure-booking-platform`}>
                 supplier timeouts and recovery
               </Link>{" "}
@@ -298,8 +298,8 @@ export default function BlogPostPage({
             </p>
             <p>
               For teams working on booking systems and supplier connections,{" "}
-              <a href="https://travel.webbinghub.io" target="_blank" rel="noopener noreferrer">
-                WebbingHUB Travel
+              <a href="https://miradoro.webbinghub.io" target="_blank" rel="noopener noreferrer">
+                Miradoro
               </a>{" "}
               focuses on the integration layer and the operational realities behind hotel distribution.
             </p>
@@ -310,7 +310,7 @@ export default function BlogPostPage({
                 <a href="https://developers.expediagroup.com/rapid/lodging/reference/error-responses" target="_blank" rel="noopener noreferrer">
                   Expedia Group, Rapid API common error responses
                 </a>
-                <span className={styles.sourceNote}>A timeout or 5xx can follow a reservation that already exists. Retrieve it before booking again. This describes the supplier, not WebbingHUB Travel.</span>
+                <span className={styles.sourceNote}>A timeout or 5xx can follow a reservation that already exists. Retrieve it before booking again. This describes the supplier, not Miradoro.</span>
               </li>
             </ul>
           </div>
