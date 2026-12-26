@@ -4,6 +4,15 @@ import { locales, defaultLocale, retiredLocales, singleLocalePages, isBlogPath, 
 // Mihai's personal page (Romanian, not a WebbingHUB company page): served as is, no locale prefix
 const UNPREFIXED_PAGES = new Set(['/mihai-travel']);
 
+// Let a page through, telling it which path was requested. The 404 page reads this
+// header on the server, so its HTML shows the real address and language (crawlers
+// and AI agents read that HTML, not what the browser fixes up afterwards).
+function passThrough(request: NextRequest) {
+  const headers = new Headers(request.headers);
+  headers.set('x-pathname', request.nextUrl.pathname);
+  return NextResponse.next({ request: { headers } });
+}
+
 export function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl;
 
@@ -18,7 +27,7 @@ export function middleware(request: NextRequest) {
   }
 
   // Pages that live outside the locale system, at their own address
-  if (UNPREFIXED_PAGES.has(pathname.replace(/\/+$/, ''))) return NextResponse.next();
+  if (UNPREFIXED_PAGES.has(pathname.replace(/\/+$/, ''))) return passThrough(request);
 
   const [, first = '', ...rest] = pathname.split('/');
   const restPath = rest.length ? `/${rest.join('/')}` : '';
@@ -27,7 +36,7 @@ export function middleware(request: NextRequest) {
 
   // Spanish exists only for the blog. Other /es URLs redirect like a retired locale.
   if (first === 'es') {
-    if (isBlogPath(restPath)) return NextResponse.next();
+    if (isBlogPath(restPath)) return passThrough(request);
     const target = singleLocalePages[restPath] ?? defaultLocale;
     const url = request.nextUrl.clone();
     url.pathname = `/${target}${restPath}`;
@@ -40,7 +49,7 @@ export function middleware(request: NextRequest) {
   // Where this page lives: its only language, else the requested one, else default
   const target: Locale = singleLocalePages[path] ?? (hasLocale ? (first as Locale) : defaultLocale);
 
-  if (hasLocale && first === target) return NextResponse.next();
+  if (hasLocale && first === target) return passThrough(request);
 
   // Missing, retired or wrong locale → permanent redirect
   const url = request.nextUrl.clone();

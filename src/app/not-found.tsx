@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { headers } from "next/headers";
 import { Cormorant, Jost } from "next/font/google";
 // Tokens and resets for pages outside [locale], where globals.css is never loaded (see standalone.css)
 import "./standalone.css";
@@ -17,10 +18,14 @@ export const metadata: Metadata = {
 
 // Every unmatched address lands here with a 404 status. Real links for people,
 // and a plain map (sitemap, llms.txt) for search engines and AI assistants.
+// Rendered per request: the middleware passes the requested path in x-pathname,
+// so the HTML itself carries the right language and address.
 export default function NotFound() {
+  const path = headers().get("x-pathname");
+  const locale = path === "/ro" || path?.startsWith("/ro/") ? "ro" : "en";
   return (
     <div className={`${cormorant.variable} ${jost.variable}`}>
-      <NotFoundView guides={{ en: siteGuide("en"), ro: siteGuide("ro") }} />
+      <NotFoundView locale={locale} path={path} guide={siteGuide(locale)} />
     </div>
   );
 }

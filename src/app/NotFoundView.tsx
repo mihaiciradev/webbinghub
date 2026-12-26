@@ -1,8 +1,5 @@
-"use client";
-
 import Image from "next/image";
 import Link from "next/link";
-import { usePathname } from "next/navigation";
 import logo from "@/new/full_logo_gold.svg";
 import type { SiteGuide } from "@/lib/siteGuide";
 import styles from "./not-found.module.css";
@@ -64,11 +61,16 @@ function LinkItem({ href, label, note }: { href: string; label: string; note?: s
   );
 }
 
-export default function NotFoundView({ guides }: { guides: { en: SiteGuide; ro: SiteGuide } }) {
-  const pathname = usePathname() || "/";
-  const locale = pathname === "/ro" || pathname.startsWith("/ro/") ? "ro" : "en";
+export default function NotFoundView({
+  locale,
+  path,
+  guide: g,
+}: {
+  locale: "en" | "ro";
+  path: string | null;
+  guide: SiteGuide;
+}) {
   const t = copy[locale];
-  const g = guides[locale];
 
   return (
     <div className={styles.page} lang={locale}>
@@ -89,10 +91,12 @@ export default function NotFoundView({ guides }: { guides: { en: SiteGuide; ro: 
               {t.title}
             </h1>
             <p className={styles.body}>{t.body}</p>
-            <p className={styles.requested}>
-              <span>{t.requested}</span>
-              <code>{pathname}</code>
-            </p>
+            {path && (
+              <p className={styles.requested}>
+                <span>{t.requested}</span>
+                <code>{path}</code>
+              </p>
+            )}
             <div className={styles.actions}>
               <Link href={`/${locale}`} className={styles.primary}>
                 {t.home} <span aria-hidden="true">→</span>
